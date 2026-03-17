@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>kukirin g2 and g4!!</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial;
+      margin: 30px;
+    }
+    h1 { color: cyan; font-size: 2.5rem; }
+    h2 { color: cyan; margin-top: 30px; }
+    p { color: #ddd; font-size: 15px; }
+    li { color: #ddd; margin: 6px 0; }
+    .countdown { color: lime; font-size: 1.8rem; font-weight: bold; margin: 20px 0; }
+    .box { background-color: #111; border: 1px solid #333; padding: 15px; margin: 10px 0; border-radius: 8px; }
+    table { border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #444; padding: 8px 14px; text-align: left; }
+    th { background-color: #222; color: cyan; }
+    td { color: #ccc; }
+  </style>
+</head>
+<body>
+  <h1>kukirin g2 & g4 !!</h1>
+  <p>this is my website about the kukirin g2 and g4. i think these scooters are really cool so i made this page :)</p>
+
+  <h2>countdown to jan 16 2029</h2>
+  <div class="countdown" id="countdown">...</div>
+
+  <h2>about kukirin</h2>
+  <p>kukirin makes electric scooters. the g2 and g4 are the best ones imo. g2 is good for everyday use and the g4 is just insane lol</p>
+
+  <h2>g2 specs</h2>
+  <div class="box">
+    <p>motor - 800w (1000w peak)</p>
+    <p>top speed - 45 km/h</p>
+    <p>range - around 55 km</p>
+    <p>battery - 48v 15ah</p>
+    <p>weight - 25 kg</p>
+    <p>waterproof - ip54</p>
+    <p>brakes - mechanical disc</p>
+  </div>
+
+  <h2>g4 specs</h2>
+  <div class="box">
+    <p>motor - 2000w (2400w peak)</p>
+    <p>top speed - 70 km/h !!</p>
+    <p>range - around 75 km</p>
+    <p>battery - 60v 20ah</p>
+    <p>weight - 38 kg</p>
+    <p>waterproof - ip54</p>
+    <p>brakes - hydraulic disc</p>
+  </div>
+
+  <h2>safety stuff</h2>
+  <ul>
+    <li>both have disc brakes</li>
+    <li>front and rear suspension</li>
+    <li>ip54 so rain is fine</li>
+    <li>led lights front and back</li>
+    <li>battery protection built in</li>
+    <li>eco mode if u wanna go slow</li>
+    <li>wear a helmet seriously</li>
+  </ul>
+
+  <h2>speed limits</h2>
+  <p>the g4 can do 70 km/h but u cant just ride that fast everywhere lol</p>
+  <table>
+    <tr><th>place</th><th>limit</th></tr>
+    <tr><td>europe</td><td>25 km/h</td></tr>
+    <tr><td>uk</td><td>25 km/h (private land only)</td></tr>
+    <tr><td>usa</td><td>~25 km/h depends on state</td></tr>
+    <tr><td>australia</td><td>25 km/h</td></tr>
+    <tr><td>private land</td><td>no limit go crazy</td></tr>
+  </table>
+
+  <br><br>
+  <p style="color: gray;">not an official kukirin site - just a fan page</p>
+
+  <script>
+    function tick() {
+      var diff = new Date("2029-01-16").getTime() - Date.now();
+      var d = Math.floor(diff / 86400000);
+      var h = Math.floor((diff % 86400000) / 3600000);
+      var m = Math.floor((diff % 3600000) / 60000);
+      var s = Math.floor((diff % 60000) / 1000);
+      document.getElementById("countdown").innerText = d + " days " + h + " hours " + m + " mins " + s + " secs";
+    }
+    tick();
+    setInterval(tick, 1000);
+  </script>
+</body>
+</html>
